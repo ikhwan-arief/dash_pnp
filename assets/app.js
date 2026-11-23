@@ -966,7 +966,7 @@ function methodPanel(grid) {
         if (title === 'Normalised metrics') fwciHelp(box);
         p.body.append(box);
     }
-    p.node.append(el('p', { class: 'panel-note' }, `Snapshot ${manifest.updated_at}. ${manifest.authorships_refreshed_at?'Authorship metadata rechecked '+formatDate(manifest.authorships_refreshed_at)+'. ':''}open bibliographic metadata is CC0; document rights follow their original licenses. Networks are limited to 40 nodes and 150 links.`));
+    p.node.append(el('p', { class: 'panel-note' }, `Snapshot ${manifest.updated_at}. ${manifest.authorships_refreshed_at?'Authorship metadata rechecked '+formatDate(manifest.authorships_refreshed_at)+'. ':''}open bibliographic metadata is CC0; document rights follow their original licenses. Network maps are limited to 300 nodes and 3,000 links.`));
 }
 // Shared work detail: tabs "Details" and "Citing works" for every module that opens a work.
 let detailToken = 0;
